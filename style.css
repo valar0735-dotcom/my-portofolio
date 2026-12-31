@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3fa;
+    color: #172b4d;
+}
+
+/* Navigation Bar */
+header {
+    background: #071b33;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #45b8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #45b8ff;
+}
+
+/* All Sections */
+section {
+    padding: 65px 10%;
+    margin: 25px;
+    background: white;
+    border-radius: 15px;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(7, 27, 51, 0.08);
+}
+
+/* Home Section */
+#home {
+    background: linear-gradient(135deg, #071b33, #124b80);
+    color: rgb(225, 221, 221);
+    text-align: center;
+    padding: 120px 20px;
+    border-radius: 15px;
+}
+
+#home h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+#home h2 {
+    color: #45b8ff;
+}
+
+#home p {
+    margin-top: 12px;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #45b8ff;
+    color: #071b33;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* Section Headings */
+section h2 {
+    color: #0878c9;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #45b8ff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+section h3 {
+    color: #124b80;
+    margin-top: 15px;
+}
+
+/* Section Paragraphs */
+section p {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #42536b;
+}
+
+/* Horizontal Line */
+hr {
+    border: 0;
+    border-top: 1px solid #cbd9e8;
+    margin: 20px 0;
+}
+
+/* Footer */
+footer {
+    background: #071b33;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    section {
+        margin: 15px 10px;
+        padding: 35px 20px;
+    }
+
+    #home {
+        padding: 80px 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+}
